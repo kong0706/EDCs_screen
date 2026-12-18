@@ -12,6 +12,9 @@ pyarrow == 14.0.2
 torch == 2.1.2+cpu
 torch-geometric == 2.3.1
 
+# xgboost 1.6.2 imports pkg_resources; setuptools >= 82 removed it.
+setuptools == 80.10.2
+
 rdkit == 2023.9.5
 deepchem == 2.8.0
 gensim == 4.3.3

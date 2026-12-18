@@ -1,0 +1,158 @@
+{
+    "binder_none_GT": {
+        "hidden_channels": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 0.9,
+        "pos_weight": 1.000579207825228,
+        "batch_size": 128,
+        "n_heads": 1
+    },
+    "binder_none_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.9,
+        "pos_weight": 1.014402162963538,
+        "batch_size": 32
+    },
+    "binder_none_GCN": {
+        "hidden_channels": 64,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.9,
+        "pos_weight": 1.0556278097507485,
+        "batch_size": 32
+    },
+    "binder_none_GAT": {
+        "hidden_channels": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.1388128375525874,
+        "batch_size": 32
+    },
+    "binder_none_AFP": {
+        "hidden_channels": 16,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 0.9,
+        "pos_weight": 1.1554842753380863,
+        "batch_size": 32,
+        "num_timesteps": 5
+    },
+    "antagonist_none_GT": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.0001,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.0369779594048059,
+        "batch_size": 128,
+        "n_heads": 4
+    },
+    "antagonist_none_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.0209928166776998,
+        "batch_size": 256
+    },
+    "antagonist_none_GCN": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.9,
+        "pos_weight": 1.0019237724326555,
+        "batch_size": 256
+    },
+    "antagonist_none_GAT": {
+        "hidden_channels": 64,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.074427112130495,
+        "batch_size": 32
+    },
+    "antagonist_none_AFP": {
+        "hidden_channels": 128,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.0760604631795476,
+        "batch_size": 128,
+        "num_timesteps": 4
+    },
+    "agonist_none_GT": {
+        "hidden_channels": 128,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.0907724470578979,
+        "batch_size": 128,
+        "n_heads": 3
+    },
+    "agonist_none_GIN": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0019254018066939,
+        "batch_size": 128
+    },
+    "agonist_none_GCN": {
+        "hidden_channels": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0019253089902593,
+        "batch_size": 256
+    },
+    "agonist_none_GAT": {
+        "hidden_channels": 16,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0150212116256871,
+        "batch_size": 256
+    },
+    "agonist_none_AFP": {
+        "hidden_channels": 16,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.1124786519426206,
+        "batch_size": 64,
+        "num_timesteps": 3
+    }
+}

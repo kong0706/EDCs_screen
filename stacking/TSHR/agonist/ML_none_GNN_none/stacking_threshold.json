@@ -1,0 +1,7 @@
+{
+  "metric": "MCC",
+  "threshold": 0.6930303030303031,
+  "second_level_oof_metric": 0.8315625732497401,
+  "selection_split": "outer_train_second_level_oof",
+  "applied_to": "outer_test"
+}

@@ -1,0 +1,210 @@
+{
+    "agonist_ros_GT": {
+        "hidden_channels": 64,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.245286932691693,
+        "batch_size": 64,
+        "n_heads": 4
+    },
+    "agonist_ros_GIN": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.1216436688036395,
+        "batch_size": 128
+    },
+    "agonist_ros_GCN": {
+        "hidden_channels": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.1616287140946138,
+        "batch_size": 32
+    },
+    "agonist_ros_GAT": {
+        "hidden_channels": 128,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.1024811891644208,
+        "batch_size": 256
+    },
+    "agonist_ros_AFP": {
+        "hidden_channels": 128,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "gamma": 0.9,
+        "pos_weight": 1.1952429877980446,
+        "batch_size": 32,
+        "num_timesteps": 1
+    },
+    "antagonist_none_GT": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.0001,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.0208263789804368,
+        "batch_size": 128,
+        "n_heads": 4
+    },
+    "antagonist_none_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.032639679217694,
+        "batch_size": 256
+    },
+    "antagonist_none_GCN": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0019241179790424,
+        "batch_size": 256
+    },
+    "antagonist_none_GAT": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0019241179790424,
+        "batch_size": 256
+    },
+    "antagonist_none_AFP": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0790993385971557,
+        "batch_size": 256,
+        "num_timesteps": 3
+    },
+    "agonist_rus_GT": {
+        "hidden_channels": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.001,
+        "gamma": 0.8,
+        "pos_weight": 1.0821049044639341,
+        "batch_size": 64,
+        "n_heads": 4
+    },
+    "agonist_rus_GIN": {
+        "hidden_channels": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.1616287140946138,
+        "batch_size": 32
+    },
+    "agonist_rus_GCN": {
+        "hidden_channels": 64,
+        "num_layers": 3,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.1616287140946138,
+        "batch_size": 32
+    },
+    "agonist_rus_GAT": {
+        "hidden_channels": 16,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.2439896433790836,
+        "batch_size": 32
+    },
+    "agonist_rus_AFP": {
+        "hidden_channels": 32,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.259974230168577,
+        "batch_size": 64,
+        "num_timesteps": 3
+    },
+    "agonist_none_GT": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.0001,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.0369779594048059,
+        "batch_size": 128,
+        "n_heads": 4
+    },
+    "agonist_none_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.032639679217694,
+        "batch_size": 256
+    },
+    "agonist_none_GCN": {
+        "hidden_channels": 128,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0024651294478135,
+        "batch_size": 256
+    },
+    "agonist_none_GAT": {
+        "hidden_channels": 128,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0037335537466998,
+        "batch_size": 128
+    },
+    "agonist_none_AFP": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 0.8,
+        "pos_weight": 1.0138975581790164,
+        "batch_size": 128,
+        "num_timesteps": 3
+    }
+}

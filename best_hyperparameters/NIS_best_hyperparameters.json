@@ -1,0 +1,158 @@
+{
+    "binder_ros_GT": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.3446651563093934,
+        "batch_size": 64,
+        "n_heads": 1
+    },
+    "binder_ros_GIN": {
+        "hidden_channels": 16,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.0403680500667827,
+        "batch_size": 32
+    },
+    "binder_ros_GCN": {
+        "hidden_channels": 32,
+        "num_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.5491955334501184,
+        "batch_size": 256
+    },
+    "binder_ros_GAT": {
+        "hidden_channels": 32,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.4672311508249327,
+        "batch_size": 64
+    },
+    "binder_ros_AFP": {
+        "hidden_channels": 128,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "gamma": 0.9,
+        "pos_weight": 1.1952429877980446,
+        "batch_size": 32,
+        "num_timesteps": 1
+    },
+    "binder_rus_GT": {
+        "hidden_channels": 128,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.4867389999673568,
+        "batch_size": 64,
+        "n_heads": 2
+    },
+    "binder_rus_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 5,
+        "dropout": 0.5,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 0.5,
+        "pos_weight": 1.5432602759017024,
+        "batch_size": 256
+    },
+    "binder_rus_GCN": {
+        "hidden_channels": 16,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0303834511301917,
+        "batch_size": 64
+    },
+    "binder_rus_GAT": {
+        "hidden_channels": 16,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.0047401196530892,
+        "batch_size": 64
+    },
+    "binder_rus_AFP": {
+        "hidden_channels": 32,
+        "num_layers": 1,
+        "dropout": 0.2,
+        "lr": 0.01,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.4319450186421157,
+        "batch_size": 64,
+        "num_timesteps": 2
+    },
+    "binder_none_GT": {
+        "hidden_channels": 32,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "gamma": 1,
+        "pos_weight": 1.0072529167037265,
+        "batch_size": 32,
+        "n_heads": 1
+    },
+    "binder_none_GIN": {
+        "hidden_channels": 128,
+        "num_layers": 3,
+        "dropout": 0.5,
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.096837374221399,
+        "batch_size": 256
+    },
+    "binder_none_GCN": {
+        "hidden_channels": 64,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.0151922154847886,
+        "batch_size": 32
+    },
+    "binder_none_GAT": {
+        "hidden_channels": 64,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 0.995,
+        "pos_weight": 1.0339977098907478,
+        "batch_size": 32
+    },
+    "binder_none_AFP": {
+        "hidden_channels": 128,
+        "num_layers": 1,
+        "dropout": 0.5,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "gamma": 0.995,
+        "pos_weight": 1.0590222219617527,
+        "batch_size": 128,
+        "num_timesteps": 3
+    }
+}

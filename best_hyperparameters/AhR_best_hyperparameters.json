@@ -1,0 +1,54 @@
+{
+    "agonist_none_GT": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.0001,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.0369779594048059,
+        "batch_size": 128,
+        "n_heads": 4
+    },
+    "agonist_none_GIN": {
+        "hidden_channels": 32,
+        "num_layers": 4,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "gamma": 0.995,
+        "pos_weight": 1.082880662148551,
+        "batch_size": 128
+    },
+    "agonist_none_GCN": {
+        "hidden_channels": 128,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0181848889553737,
+        "batch_size": 64
+    },
+    "agonist_none_GAT": {
+        "hidden_channels": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "gamma": 0.995,
+        "pos_weight": 1.0136166516204546,
+        "batch_size": 64
+    },
+    "agonist_none_AFP": {
+        "hidden_channels": 64,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "gamma": 1,
+        "pos_weight": 1.0789309865586234,
+        "batch_size": 128,
+        "num_timesteps": 3
+    }
+}

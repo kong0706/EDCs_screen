@@ -1,10 +1,10 @@
-deepchem == 2.7.1
+deepchem == 2.8.0
 imbalanced-learn == 0.7.0
 lightgbm == 4.5.0
 numpy == 1.21.6
 optuna == 4.0.0
 torch == 1.13.1
-rdkit == 2022.09.1
+rdkit == 2023.9.5
 scikit-learn == 1.0.2
 torch-geometric == 2.3.1
 xgboost == 1.6.2
